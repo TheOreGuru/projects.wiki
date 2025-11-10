@@ -1,15 +1,22 @@
-### Project CraveMC
-**A modern minecraft survival city builder experience.**
+# A Test project
+**A modern minecraft wiki example**
+
+
+# Rules
+1. **No cheating or the use of mods that offer unfair advantages**
+      
+      > [Allowed Modifications](url)
+      >
+      > [Banned Modifications](url)
+1. **Whatever rule is next**
 
 
 ***
 
-Rules
-1. Test
-     > [test](url)
-1. 
-
 
 [Information](url)
+
+
+***
 
 [Roadmap](url)
